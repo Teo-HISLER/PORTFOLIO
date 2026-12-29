@@ -1,0 +1,3 @@
+GLightbox({
+  selector: ".gallery-lightbox",
+});

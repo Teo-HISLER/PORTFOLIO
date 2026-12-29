@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Référendum de vote — SAE 2026 | Portfolio Téo HISLER</title>
+    <meta
+      name="description"
+      content="Présentation d'une application de référendum et de vote réalisée en SAE en 2026 avec Java, SQLite, GitLab et Scrum."
+    />
+
+    <link href="../img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../vendor/aos/aos.css" rel="stylesheet" />
+    <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link href="../css/style_Projet_final.css" rel="stylesheet" />
+  </head>
+
+  <body class="project-detail-page">
+    <button
+      class="mobile-nav-toggle d-xl-none"
+      type="button"
+      aria-label="Ouvrir le menu"
+      aria-expanded="false"
+    >
+      <span class="menu-toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <header id="header">
+      <div class="d-flex flex-column">
+        <div class="profile text-center">
+          <br /><br />
+          <h1 class="text-light">Téo HISLER</h1>
+          <p class="text-light">Projets</p>
+        </div>
+        <nav
+          id="navbar"
+          class="nav-menu navbar"
+          aria-label="Navigation du projet"
+        >
+          <ul class="list-unstyled">
+            <li>
+              <a href="../../index.html" class="nav-link"
+                ><i class="bx bx-home" aria-hidden="true"></i
+                ><span>Accueil</span></a
+              >
+            </li>
+            <li>
+              <a href="../../index.html#portfolio" class="nav-link"
+                ><i class="bx bx-grid-alt" aria-hidden="true"></i
+                ><span>Tous les projets</span></a
+              >
+            </li>
+            <li>
+              <a href="#contexte" class="nav-link scrollto"
+                ><i class="bx bx-file" aria-hidden="true"></i
+                ><span>Contexte</span></a
+              >
+            </li>
+            <li>
+              <a href="#fonctionnalites" class="nav-link scrollto"
+                ><i class="bx bx-check-shield" aria-hidden="true"></i
+                ><span>Fonctionnalités</span></a
+              >
+            </li>
+            <li>
+              <a href="#bilan" class="nav-link scrollto"
+                ><i class="bx bx-book-open" aria-hidden="true"></i
+                ><span>Bilan</span></a
+              >
+            </li>
+            <li>
+              <a href="#traces" class="nav-link scrollto"
+                ><i class="bx bx-list-check" aria-hidden="true"></i
+                ><span>Parcours de vote</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="py-5">
+        <h2 class="section-title">Référendum de vote — SAE 2026</h2>
+        <div class="ap-item">
+          <section
+            class="project-showcase"
+            aria-label="Présentation du projet de vote"
+          >
+            <header>
+              <h2>Application de gestion des référendums et des votes</h2>
+              <p class="stack">Java • SQLite • GitLab • Méthode Scrum</p>
+              <p class="stack">Projet réalisé en SAE · 2026</p>
+            </header>
+
+            <article id="contexte" class="bloc-partie" data-partie="01">
+              <h3 data-num="01">Contexte et objectif</h3>
+              <p>
+                Dans le cadre d'une SAE en 2026, nous avons réalisé une solution
+                de vote composée de trois applications destinées à des profils
+                différents. L'objectif était de couvrir le déroulement d'un
+                référendum, depuis sa création jusqu'au dépouillement, avec des
+                responsabilités distinctes pour l'administrateur, le client et
+                le scrutateur.
+              </p>
+            </article>
+
+            <article class="bloc-partie" data-partie="02">
+              <h3 data-num="02">Ma mission et les règles à respecter</h3>
+              <p>
+                Le fonctionnement devait permettre à l'administrateur de gérer
+                les comptes clients et de créer des référendums. Chaque client
+                ne peut voter qu'une seule fois pour un même référendum. Le
+                scrutateur intervient ensuite pour effectuer le dépouillement.
+              </p>
+            </article>
+
+            <article id="fonctionnalites" class="bloc-partie" data-partie="03">
+              <h3 data-num="03">Trois applications, trois rôles</h3>
+              <div class="applications">
+                <section class="app-card">
+                  <span class="app-badge">Administration</span>
+                  <h4>Gérer les référendums</h4>
+                  <ul>
+                    <li>Gérer les comptes des clients.</li>
+                    <li>Créer les référendums soumis au vote.</li>
+                  </ul>
+                </section>
+                <section class="app-card app-production">
+                  <span class="app-badge">Client</span>
+                  <h4>Participer au vote</h4>
+                  <ul>
+                    <li>Consulter un référendum et y enregistrer son choix.</li>
+                    <li>
+                      Respecter la règle d'un seul vote par client et par
+                      référendum.
+                    </li>
+                  </ul>
+                </section>
+                <section class="app-card">
+                  <span class="app-badge">Scrutateur</span>
+                  <h4>Effectuer le dépouillement</h4>
+                  <ul>
+                    <li>Accéder aux référendums à dépouiller.</li>
+                    <li>Réaliser le dépouillement des votes.</li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article id="bilan" class="bloc-partie" data-partie="04">
+              <h3 data-num="04">Technologies, méthode et compétences</h3>
+              <p>
+                L'application a été développée en Java et utilise SQLite pour
+                les données. GitLab a servi d'outil de gestion du projet, et
+                nous avons organisé le travail avec la méthode Scrum. Ce projet
+                m'a permis de travailler sur la modélisation de données, la
+                séparation des rôles et la traduction de règles fonctionnelles
+                en comportements applicatifs.
+              </p>
+            </article>
+
+            <article id="traces" class="bloc-partie" data-partie="03">
+              <h3 data-num="05">Parcours fonctionnel du vote</h3>
+              <p class="gallery-evidence">
+                Cette synthèse reprend les trois étapes et les responsabilités
+                décrites pour le projet. Les captures d'écran et extraits du
+                dépôt ne sont pas encore présents dans les fichiers du
+                portfolio.
+              </p>
+              <div class="applications">
+                <section class="app-card">
+                  <span class="app-badge">Étape 1</span>
+                  <h4>Préparer</h4>
+                  <p>
+                    L'administrateur crée un référendum et gère les comptes
+                    clients.
+                  </p>
+                </section>
+                <section class="app-card app-production">
+                  <span class="app-badge">Étape 2</span>
+                  <h4>Voter</h4>
+                  <p>
+                    Le client exprime son choix une seule fois pour le
+                    référendum concerné.
+                  </p>
+                </section>
+                <section class="app-card">
+                  <span class="app-badge">Étape 3</span>
+                  <h4>Dépouiller</h4>
+                  <p>
+                    Le scrutateur procède au dépouillement des votes
+                    enregistrés.
+                  </p>
+                </section>
+              </div>
+            </article>
+
+            <p class="project-back-link">
+              <a href="../../index.html#portfolio">Retour à tous les projets</a>
+            </p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="../vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="../vendor/aos/aos.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="../vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="../vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="../vendor/typed.js/typed.umd.js"></script>
+    <script src="../vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

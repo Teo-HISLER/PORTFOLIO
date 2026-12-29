@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dominions — SAE 2025 | Portfolio Téo HISLER</title>
+    <meta
+      name="description"
+      content="Présentation du jeu Dominion et de son extension Seaside, développé en Java avec JavaFX et testé avec JUnit dans le cadre d'une SAE en 2025."
+    />
+
+    <link href="../img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../vendor/aos/aos.css" rel="stylesheet" />
+    <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="../vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
+    <link href="../css/style_Projet_final.css" rel="stylesheet" />
+  </head>
+
+  <body class="project-detail-page">
+    <button
+      class="mobile-nav-toggle d-xl-none"
+      type="button"
+      aria-label="Ouvrir le menu"
+      aria-expanded="false"
+    >
+      <span class="menu-toggle-icon" aria-hidden="true">☰</span>
+    </button>
+
+    <header id="header">
+      <div class="d-flex flex-column">
+        <div class="profile text-center">
+          <br /><br />
+          <h1 class="text-light">Téo HISLER</h1>
+          <p class="text-light">Projets</p>
+        </div>
+        <nav
+          id="navbar"
+          class="nav-menu navbar"
+          aria-label="Navigation du projet"
+        >
+          <ul class="list-unstyled">
+            <li>
+              <a href="../../index.html" class="nav-link"
+                ><i class="bx bx-home" aria-hidden="true"></i
+                ><span>Accueil</span></a
+              >
+            </li>
+            <li>
+              <a href="../../index.html#portfolio" class="nav-link"
+                ><i class="bx bx-grid-alt" aria-hidden="true"></i
+                ><span>Tous les projets</span></a
+              >
+            </li>
+            <li>
+              <a href="#contexte" class="nav-link scrollto"
+                ><i class="bx bx-file" aria-hidden="true"></i
+                ><span>Contexte</span></a
+              >
+            </li>
+            <li>
+              <a href="#fonctionnalites" class="nav-link scrollto"
+                ><i class="bx bx-cog" aria-hidden="true"></i
+                ><span>Fonctionnalités</span></a
+              >
+            </li>
+            <li>
+              <a href="#methode" class="nav-link scrollto"
+                ><i class="bx bx-test-tube" aria-hidden="true"></i
+                ><span>Méthode</span></a
+              >
+            </li>
+            <li>
+              <a href="#bilan" class="nav-link scrollto"
+                ><i class="bx bx-book-open" aria-hidden="true"></i
+                ><span>Bilan</span></a
+              >
+            </li>
+            <li>
+              <a href="#traces" class="nav-link scrollto"
+                ><i class="bx bx-list-check" aria-hidden="true"></i
+                ><span>Traces</span></a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <section class="py-5">
+        <h2 class="section-title">Dominions — SAE 2025</h2>
+        <div class="ap-item">
+          <section
+            class="project-showcase"
+            aria-label="Présentation du projet Dominion"
+          >
+            <header>
+              <h2>
+                Adaptation numérique de Dominion et de l'extension Seaside
+              </h2>
+              <p class="stack">Java • JavaFX • JUnit 5 • Maven</p>
+              <p class="stack">Projet réalisé en SAE · 2025</p>
+            </header>
+
+            <article id="contexte" class="bloc-partie" data-partie="01">
+              <h3 data-num="01">Contexte et contraintes</h3>
+              <p>
+                Le projet académique consistait à développer une adaptation
+                numérique du jeu de deck-building Dominion et de son extension
+                Seaside. Le défi principal était de respecter les règles du jeu,
+                les interactions entre les cartes et leurs effets, tout en
+                séparant clairement la logique métier de l'interface graphique.
+              </p>
+            </article>
+
+            <article class="bloc-partie" data-partie="02">
+              <h3 data-num="02">Ma mission</h3>
+              <p>
+                Nous avons développé le moteur de jeu et une interface
+                permettant de jouer en appliquant les règles et les effets des
+                cartes. Le travail devait couvrir le déroulement d'un tour, les
+                phases de jeu et les cartes de base ainsi que celles de
+                l'extension Seaside.
+              </p>
+            </article>
+
+            <article id="fonctionnalites" class="bloc-partie" data-partie="03">
+              <h3 data-num="03">Fonctionnalités et choix de conception</h3>
+              <div class="applications">
+                <section class="app-card">
+                  <span class="app-badge">Moteur de jeu</span>
+                  <h4>Phases et règles</h4>
+                  <ul>
+                    <li>
+                      Gestion des phases d'action, d'achat et d'ajustement du
+                      tour.
+                    </li>
+                    <li>Application des règles au fil de la partie.</li>
+                  </ul>
+                </section>
+                <section class="app-card app-production">
+                  <span class="app-badge">Cartes</span>
+                  <h4>Effets polymorphiques</h4>
+                  <ul>
+                    <li>
+                      Implémentation des effets de cartes de base et de
+                      l'extension.
+                    </li>
+                    <li>
+                      Utilisation de l'héritage et du polymorphisme, dont
+                      l'exemple de la classe Blockade.
+                    </li>
+                  </ul>
+                </section>
+                <section class="app-card">
+                  <span class="app-badge">Interface</span>
+                  <h4>Application JavaFX</h4>
+                  <ul>
+                    <li>
+                      Interface graphique pilotée par les événements
+                      utilisateur.
+                    </li>
+                    <li>
+                      Bindings dynamiques pour synchroniser l'affichage avec
+                      l'état du jeu.
+                    </li>
+                  </ul>
+                </section>
+              </div>
+            </article>
+
+            <article id="methode" class="bloc-partie" data-partie="04">
+              <h3 data-num="04">Méthode de développement et tests</h3>
+              <p>
+                Nous avons utilisé le Test-Driven Development : les règles et
+                les effets de cartes étaient d'abord formalisés par des tests
+                unitaires avec JUnit, puis implémentés. D'après le bilan du
+                projet, 62 tests JUnit ont été validés. Cette démarche visait à
+                sécuriser les règles métier et à limiter les régressions lors
+                des évolutions.
+              </p>
+            </article>
+
+            <article id="bilan" class="bloc-partie" data-partie="02">
+              <h3 data-num="05">Bilan et compétences acquises</h3>
+              <p>
+                Ce travail m'a permis de mettre en pratique la programmation
+                orientée objet en Java, notamment l'héritage et le
+                polymorphisme, le TDD avec JUnit 5, Maven et la création
+                d'interfaces événementielles avec JavaFX.
+              </p>
+              <p>
+                Le projet a été réalisé en binôme, avec une répartition entre le
+                moteur métier et l'interface. Cette organisation a demandé de
+                coordonner les composants et de vérifier les cas limites.
+              </p>
+            </article>
+
+            <article id="traces" class="bloc-partie" data-partie="03">
+              <h3 data-num="06">Traces et résultats</h3>
+              <p class="gallery-evidence">
+                Les éléments documentés pour ce projet sont le résultat de 62
+                tests JUnit passés, l'interface JavaFX et un exemple de logique
+                métier autour de la classe Blockade. Les captures d'écran et
+                extraits de code correspondants ne sont pas encore ajoutés aux
+                ressources du portfolio.
+              </p>
+              <div class="applications">
+                <section class="app-card">
+                  <span class="app-badge">Tests</span>
+                  <h4>62 tests JUnit validés</h4>
+                  <p>
+                    Résultat de test communiqué pour la validation des règles et
+                    des effets des cartes.
+                  </p>
+                </section>
+                <section class="app-card app-production">
+                  <span class="app-badge">Conception</span>
+                  <h4>Logique métier séparée de l'IHM</h4>
+                  <p>
+                    Le moteur de jeu et l'interface JavaFX sont distingués dans
+                    la conception décrite.
+                  </p>
+                </section>
+              </div>
+            </article>
+
+            <p class="project-back-link">
+              <a href="../../index.html#portfolio">Retour à tous les projets</a>
+            </p>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="../vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="../vendor/aos/aos.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="../vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="../vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="../vendor/typed.js/typed.umd.js"></script>
+    <script src="../vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
